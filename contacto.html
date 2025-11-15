@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ficha personal | Contacto</title>
+    <link rel="stylesheet" href="estilos.css" />
+  </head>
+  <body>
+    <header class="encabezado">
+      <div class="contenido">
+        <div>
+          <p class="fp">Ficha personal</p>
+          <p class="nombreestudiante">Abril Valentina Anselmi</p>
+        </div>
+        <nav class="links">
+          <a href="index.html">Inicio</a>
+          <a href="contacto.html" class="active">Contacto</a>
+        </nav>
+        <button class="modo" type="button" data-theme-toggle aria-label="Cambiar modo">
+          <span class="luna">🌙</span>
+          <span class="sol">☀️</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="separaciones">
+        <form id="contact-form" novalidate>
+          <label>
+            <span>Nombre y apellido:</span>
+            <input type="text" name="name" required />
+            <small class="error-message" data-error-for="name"></small>
+          </label>
+          <label>
+            <span>Edad:</span>
+            <input type="number" name="age" min="1" required />
+            <small class="error-message" data-error-for="age"></small>
+          </label>
+          <label>
+            <span>Email:</span>
+            <input type="email" name="email" required />
+            <small class="error-message" data-error-for="email"></small>
+          </label>
+          <label>
+            <span>Comentario:</span>
+            <textarea name="message" rows="4" required></textarea>
+            <small class="error-message" data-error-for="message"></small>
+          </label>
+          <div class="form-actions">
+            <button class="btn ghost" type="button" data-reset-form>Borrar</button>
+            <button class="btn" type="submit">Enviar</button>
+        
+          </div>
+        </form>
+      </section>
+    </main>
+
+      <footer class="diseñofooter">
+      <div class="texto">
+        <img src="uade.png" alt="Logo UADE" class="logo-uade" />
+        <p>Todos los derechos reservados</p>
+        <a class="repo-link" href="https://github.com/abrilanselmi/ficha-personal" target="_blank">
+          <img src="github.png" alt="Logo GitHub" class="github" />
+        </a>
+      </div>
+    </footer>
+
+    
+    <script src="scripts.js"></script>
+  </body>
+</html>
